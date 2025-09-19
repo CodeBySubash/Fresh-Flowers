@@ -1,0 +1,29 @@
+html{
+    scroll-behavior: smooth;
+   
+}
+body,.hero{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.nav-item a:hover{
+  color:#333;
+  transition: all 0.5s;
+  text-decoration: underline;
+}
+.card{
+    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+.card img:hover{
+    transform: scale(1.13);
+    transition: all 0.5s;
+}
+.badge{
+   margin-left: 30%;
+}
+a{
+    color: aliceblue;
+}
